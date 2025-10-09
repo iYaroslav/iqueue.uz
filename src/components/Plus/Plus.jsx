@@ -37,7 +37,7 @@ const Plus = () => {
 
         <div className={styles.plusContent}>
           <ul className={styles.plusList}>
-            <li className={styles.plusListItem}>
+            <li className={styles.plusListItem} >
               <div className={styles.plusListItemImg}>
                 <img loading='lazy' src="images/plus1.png" alt="plus" />
               </div>
@@ -45,9 +45,6 @@ const Plus = () => {
                 <div className={styles.plusItemTop}>
                   <div className={styles.plusItemInfo}>
                     {t('advantages_block1_button1')}
-                  </div>
-                  <div className={`${styles.plusItemInfo} ${styles.active}`}>
-                    {t('advantages_block1_button2')}
                   </div>
                 </div>
                 <div className={styles.plusItemArticle}>

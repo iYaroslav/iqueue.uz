@@ -16,8 +16,8 @@ const Banner = forwardRef(({ }, ref) => {
             <div className="container">
                 <div className={styles.heading}>
                     <div className={styles.dopText}>{t('exp')}</div> {/* 12 лет на рынке Узбекистана */}
-                    <h1>{t('banner_title')}</h1> {/* Сертифицированный производитель ПО и железа */}
-                    <p>{t('banner_subtitle')}</p> {/* Мы - компания "Mobile Solutions"... */}
+                  <h1>{t('banner_subtitle')}</h1> {/* Мы - компания "Mobile Solutions"... */}
+                  <p>{t('banner_title')}</p> {/* Сертифицированный производитель ПО и железа */}
                 </div>
                 <div className={styles.flexitem}>
                     <div className={styles.item}>
@@ -43,8 +43,8 @@ const Banner = forwardRef(({ }, ref) => {
                         </div>
                     </div>
                     <div className={styles.item}>
-                        <div className={`${styles.imagesitemlast} ${styles.iconthree}`}>
-                            <img loading="lazy" src="images/logo-clients.png" alt="" />
+                        <div className={`${styles.imagesitem} ${styles.icontwo}`}>
+                            <img loading="lazy" src="/images/partners/handshake-svgrepo-com.svg" alt=""/>
                         </div>
                         <div className={styles.blockitem}>
                             <h6>{t('card3_title')}</h6> {/* 2000+ */}
@@ -168,9 +168,6 @@ const Banner = forwardRef(({ }, ref) => {
                             </div>
                         </div>
                         <div className={styles.itemContent}>
-                            <div className={`${styles.imagesitemlast} ${styles.iconthree}`}>
-                                <img loading="lazy" src="images/logo-clients.png" alt="" />
-                            </div>
                             <div className={styles.blockitem}>
                                 <h6>{t('card3_title')}</h6> {/* 2000+ */}
                                 <p className={styles.other}>{t('card3_subtitle')}</p> {/* Довольных партнеров */}
@@ -180,18 +177,7 @@ const Banner = forwardRef(({ }, ref) => {
                 </div>
                 <div className={styles.bottom}>
                     <div className={styles.bottomIcon}>
-                        <svg className={styles.bottomIconArrow} width="8" height="55" viewBox="0 0 8 55" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path fillRule="evenodd" clipRule="evenodd" d="M4.44127 0H3.44127V48.25H0.0441589L3.94127 55L7.83839 48.25H4.44127V0Z" fill="black" />
-                        </svg>
-                        <svg className={styles.bottomIconSquare} width="47" height="46" viewBox="0 0 47 46" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="-1.24873" y="23" width="35" height="35" rx="5.5" transform="rotate(-45 -1.24873 23)" stroke="url(#paint0_diamond_312_29)" />
-                            <defs>
-                                <radialGradient id="paint0_diamond_312_29" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(17.4584 21.9706) rotate(88.2101) scale(45.2769)">
-                                    <stop stopColor="#50DD3D" />
-                                    <stop offset="1" stopColor="#0F7D00" />
-                                </radialGradient>
-                            </defs>
-                        </svg>
+                        <div className={styles.bottomWheel}/>
                     </div>
                     <h3>{t('scroll')}</h3> {/* Проскрольте чтобы увидеть больше */}
                 </div>

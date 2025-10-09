@@ -93,7 +93,7 @@ const Header = ({
       >
         <img
           loading="lazy"
-          src="/images/logo-green.svg"
+          src="/images/logo.svg"
           alt=""
           draggable="false"
           className={ styles.logo }
@@ -133,7 +133,7 @@ const Header = ({
         >
           <img
             loading="lazy"
-            src="/images/logo-green.svg"
+            src="/images/logo.svg"
             alt=""
             draggable="false"
             className={ styles.logo }

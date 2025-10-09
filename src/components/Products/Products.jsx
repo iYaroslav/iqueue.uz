@@ -218,12 +218,14 @@ const Products = forwardRef(({ }, ref) => {
                     alt={product.name[currentLang]}
                   />
                 </div>
+                <div style={{display: 'flex', flexDirection: 'column', gap: '10px'}}>
                 <h3 className={styles.productsItemTitle}>{product.name[currentLang]}</h3>
                 <p className={styles.productsItemText}>{product.desc[currentLang]}</p>
                 <ul className={styles.productsItemList}>
                   <li>{product.featureOne}</li>
                   <li>{product.featureTwo}</li>
                 </ul>
+                </div>
               </li>
             ))}
           </ul>

@@ -9,9 +9,12 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "framer-motion": "^12.23.22",
     "i18next": "^23.16.0",
+    "lucide-react": "^0.545.0",
     "next": "14.2.14",
     "next-i18next": "^15.3.1",
+    "prop-types": "^15.8.1",
     "react": "^18",
     "react-dom": "^18",
     "react-i18next": "^15.0.3",

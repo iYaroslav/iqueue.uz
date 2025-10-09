@@ -56,20 +56,19 @@
         align-items: flex-end;
         &Phone {
             display: block;
-            @include res("font-size", 72px);
+            @include res("font-size", 52px);
             @include res("line-height", 104.04px);
             font-weight: 400;
             text-align: left;
             font-family: "Jost";
             color: #152040;
             @include media(768) {
-                @include resl("font-size", 50px);
+                @include resl("font-size", 40px);
                 @include resl("line-height", 64.04px);
             }
             @include media(576) {
-                @include resa("font-size", 42px);
+                @include resa("font-size", 32px);
                 @include resa("line-height", 53.68px);
-                font-weight: 700;
             }
         }
         &Address {

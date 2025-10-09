@@ -212,7 +212,7 @@
       bottom: 0;
       left: 50%;
       transform: translateX(-50%);
-      background-color: #152040;
+      background-color: #14a800;
       transition: width 200ms;
       @include res("height", 1px);
       @include media(768) {

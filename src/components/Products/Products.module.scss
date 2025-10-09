@@ -10,7 +10,7 @@
     text-align: center;
     color: #1e4870;
     @include res("margin-bottom", 16px);
-    @include res("font-size", 64px);
+    @include res("font-size", 54px);
     @include res("line-height", 62.72px);
     @include media(768) {
       @include resl("margin-bottom", 16px);
@@ -31,8 +31,8 @@
     margin: auto;
     @include res("margin-bottom", 48px);
     @include res("max-width", 800px);
-    @include res("font-size", 21px);
-    @include res("line-height", 30.24px);
+    @include res("font-size", 19px);
+    @include res("line-height", 23.24px);
     @include media(768) {
       @include resl("margin-bottom", 32px);
       @include resl("font-size", 13px);

@@ -2,10 +2,12 @@ import "@/styles/globals.scss"
 import { appWithTranslation } from 'next-i18next'
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/router'
+import { useTranslation } from 'next-i18next'
 
 function MyApp({ Component, pageProps }) {
   const router = useRouter()
   const [defLang, setDefLang] = useState('')
+  const { i18n } = useTranslation()
 
   useEffect(() => {
     const storageLocale = localStorage.getItem('defLocale')
@@ -32,6 +34,12 @@ function MyApp({ Component, pageProps }) {
       { locale: locale },
     ).catch(console.error)
   }, [])
+
+  if (process.env.NODE_ENV === 'development') {
+    i18n.reloadResources()
+      .then(() => console.log('i18n translations reloaded'))
+      .catch((e) => console.error(e));
+  }
 
   return <Component { ...pageProps } defLang={ defLang }/>
 }

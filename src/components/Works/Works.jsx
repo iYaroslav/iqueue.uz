@@ -1,10 +1,11 @@
 import styles from './Works.module.scss';
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Pagination } from 'swiper/modules';
 import { useTranslation } from 'next-i18next';
 import "swiper/css";
 import 'swiper/css/pagination';
+import MorphPlayPause from "./MorphPlayPause";
 
 const categories = [
   { label: 'financial_sector', translationKey: 'financial_sector' },
@@ -72,10 +73,25 @@ const works = [
 const Works = () => {
   const { t } = useTranslation('common');
   const [activeLine, setActiveLine] = useState(0);
+  const [isPlaying, setIsPlaying] = useState(true)
+  const swiperRef = useRef(null)
   const { i18n } = useTranslation();
   const currentLang = i18n.language;
 
   const activeWorks = works[activeLine];
+
+  const togglePlay = () => {
+    const swiper = swiperRef.current;
+    if (!swiper || !swiper.autoplay) return;
+
+    if (swiper.autoplay.running) {
+      swiper.autoplay.stop();
+      setIsPlaying(false);
+    } else {
+      swiper.autoplay.start();
+      setIsPlaying(true);
+    }
+  };
 
   return (
     <section className={styles.works}>
@@ -101,15 +117,24 @@ const Works = () => {
       </ul>
 
       <div className={`container ${styles.worksSlider}`}>
+          <div
+            className={styles.playPauseBtn}
+            onClick={togglePlay}
+            aria-pressed={!isPlaying}
+          >
+            <MorphPlayPause playing={isPlaying} size={25} />
+          </div>
         <Swiper
           spaceBetween={10}
           autoplay={{
-            delay: 3500,
-            disableOnInteraction: true,
+            delay: 1800,
+            disableOnInteraction: false,
+            pauseOnMouseEnter: true,
           }}
           pagination={{ clickable: true }}
           modules={[Autoplay, Pagination]}
           className={`swiperWorks ${styles.worksSwiper}`}
+          onSwiper={(swiper) => { swiperRef.current = swiper }}
         >
           {activeWorks.map((el, index) => (
             <SwiperSlide key={index}>

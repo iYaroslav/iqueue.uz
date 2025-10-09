@@ -11,6 +11,7 @@ import Works from "@/components/Works/Works"
 import Plus from "@/components/Plus/Plus"
 import { serverSideTranslations } from 'next-i18next/serverSideTranslations'
 
+
 function Home({ defLang }) {
   const [currentBlock, setCurrentBlock] = useState('main')
   const mainRef = useRef(null)

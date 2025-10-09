@@ -16,8 +16,9 @@
             margin: 0;
             font-weight: 800;
             color: #152040;
-            @include res("font-size", 64px);
-            @include res("line-height", 62.72px);
+            text-wrap: balance;
+            @include res("font-size", 54px);
+            @include res("line-height", 52.72px);
             @include media(768) {
                 @include resl("margin-bottom", 16px);
                 @include resl("font-size", 36px);

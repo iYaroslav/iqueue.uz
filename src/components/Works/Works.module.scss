@@ -2,21 +2,25 @@
 
 .works {
   @include res("margin-top", 120px);
+
   @include media(576) {
     @include resa("margin-top", 64px);
   }
+
   &Title {
     font-weight: 700;
     text-align: center;
     color: #1e4870;
     @include res("margin-bottom", 16px);
-    @include res("font-size", 64px);
+    @include res("font-size", 54px);
     @include res("line-height", 62.72px);
+
     @include media(768) {
       @include resl("margin-bottom", 16px);
       @include resl("font-size", 42px);
       @include resl("line-height", 41.16px);
     }
+
     @include media(576) {
       @include resa("margin-bottom", 16px);
       @include resa("font-size", 42px);
@@ -31,13 +35,15 @@
     margin: auto;
     @include res("margin-bottom", 48px);
     @include res("max-width", 800px);
-    @include res("font-size", 21px);
-    @include res("line-height", 30.24px);
+    @include res("font-size", 19px);
+    @include res("line-height", 18.24px);
+
     @include media(768) {
       @include resl("margin-bottom", 32px);
       @include resl("font-size", 13px);
       @include resl("line-height", 19.24px);
     }
+
     @include media(576) {
       max-width: 100%;
       @include resa("font-size", 15px);
@@ -45,39 +51,71 @@
       @include resa("margin-bottom", 32px);
     }
   }
+
   &Slider {
     overflow: hidden;
+    position: relative;
     @include res("height", 460px);
     @include res("margin-top", 24px);
+
     @include media(768) {
       @include resl("height", 370px);
     }
+
     @include media(576) {
       @include resa("margin-top", 12px);
       @include resa("height", 275px);
     }
+
   }
+
+  .playPauseBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    bottom: clamp(20px, 3vw, 40px);
+    right: clamp(5px, 1.7vw, 17px);
+    z-index: 5;
+    width: clamp(40px, 4vw, 50px);
+    height: clamp(40px, 4vw, 50px);
+    border-radius: 15px;
+    border-radius: 90px;
+    background: #14a800;
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+
   &Content {
     @include res("border-radius", 32px);
     overflow: hidden;
     position: relative;
+
     @include media(576) {
       @include resa("border-radius", 24px);
     }
+
     &Img {
       @include res("height", 440px);
+
       @include media(768) {
         @include resl("height", 350px);
       }
+
       @include media(576) {
         @include resa("height", 260px);
       }
+
       img {
         width: 100%;
         height: 100%;
         object-fit: cover;
       }
     }
+
     &Top {
       position: absolute;
       top: 0;
@@ -88,15 +126,18 @@
       align-items: flex-start;
       @include res("gap", 12px);
       @include res("padding", 24px);
+
       @include media(768) {
         @include resl("gap", 12px);
         @include resl("padding", 24px);
       }
+
       @include media(576) {
         @include resa("gap", 8px);
         @include resa("padding", 12px);
       }
     }
+
     &Info {
       font-family: Onest;
       font-weight: 500;
@@ -112,6 +153,7 @@
       @include res("padding-right", 16px);
       @include res("border-radius", 40px);
       box-shadow: 0px 4px 12px 0px #0000001f;
+
       @include media(768) {
         @include resl("border-width", 1px);
         @include resl("font-size", 15px);
@@ -121,6 +163,7 @@
         @include resl("padding-right", 16px);
         @include resl("border-radius", 40px);
       }
+
       @include media(576) {
         @include resa("border-width", 1px);
         @include resa("font-size", 15px);
@@ -131,9 +174,11 @@
         @include resa("border-radius", 40px);
         box-shadow: 0px 4px 12px 0px #0000001f;
       }
+
       &.active {
         background-color: #152040;
         color: #ffffff;
+
         @include media(576) {
           background-color: #297fff;
         }
@@ -149,6 +194,7 @@
     @include res("width", 1180px);
 
     @include res("gap", 12px);
+
     @include media(768) {
       @include resl("gap", 12px);
       @include resl("width", 768px);
@@ -157,10 +203,12 @@
       @include resl("padding-top", 3px);
       @include resl("padding-bottom ", 3px);
       overflow-x: scroll;
+
       &::-webkit-scrollbar {
         display: none;
       }
     }
+
     @include media(576) {
       @include resa("gap", 8px);
       @include resa("width", 392px);
@@ -169,6 +217,7 @@
       @include resa("padding-top", 3px);
       @include resa("padding-bottom ", 3px);
     }
+
     &Item {
       font-family: "Onest";
       font-weight: 400;
@@ -189,6 +238,7 @@
       @include res("line-height", 21.68px);
       @include res("border-radius", 46px);
       text-transform: uppercase;
+
       @include media(768) {
         text-wrap: nowrap;
         width: fit-content;
@@ -201,6 +251,7 @@
         @include resl("line-height", 16.68px);
         @include resl("border-radius", 46px);
       }
+
       @include media(576) {
         text-wrap: nowrap;
         width: fit-content;
@@ -215,11 +266,13 @@
         @include resa("border-radius", 46px);
         text-transform: none;
       }
+
       &.active {
         background-color: #14a800;
         border-color: #14a800;
         color: #ffffff;
       }
+
       h3 {
         font-family: inherit;
         font-size: inherit;
@@ -227,9 +280,11 @@
         line-height: inherit;
         color: inherit;
       }
+
       svg {
         @include res("width", 24px);
         @include res("height", 24px);
+
         @include media(576) {
           @include resa("width", 24px);
           @include resa("height", 24px);
