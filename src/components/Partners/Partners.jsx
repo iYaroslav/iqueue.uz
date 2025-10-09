@@ -7,9 +7,9 @@ const Partners = () => {
   const trackRef = useRef(null)
 
   const logos = [
-    "images/partners/2024-10-15 12.17.04.jpg",
-    "images/partners/2024-10-15 12.17.30.jpg",
-    "images/partners/2024-10-15 12.17.33.jpg",
+    "images/partners/anor.svg",
+    "images/partners/grand.svg",
+    "images/partners/aloqa.svg",
     "images/partners/2024-10-15 12.17.37.jpg",
     "images/partners/2024-10-15 12.17.41.jpg",
     "images/partners/2024-10-15 12.17.45.jpg",

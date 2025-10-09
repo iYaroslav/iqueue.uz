@@ -70,8 +70,9 @@
 }
 
 .partnersListImage {
-  height: clamp(40px, 6vw, 70px);
-  object-fit: cover;
+  height: 200px;
+  width: 200px;
+  object-fit: contain;
   padding-left: 60px;
 }
 
